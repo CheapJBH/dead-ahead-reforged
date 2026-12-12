@@ -1,6 +1,6 @@
 {
-  "versionCode": 5004,
-  "versionName": "5.0.4",
-  "changelog": "1. 全章节波次重做（混搭3类僵尸）\n2. 大尸潮6层结构\n3. 补给关降难度、奖励80币起\n4. 修复星路乱序",
-  "url": "https://gh-proxy.com/https://github.com/CheapJBH/dead-ahead-reforged/releases/download/5.0.4/DeadAhead-Reforged-5.0.4.apk"
+  "versionCode": 5336,
+  "versionName": "5.6.6",
+  "changelog": "1. 各章专属出怪池 + 双向串门，前章怪保留\n2. 小尸潮只放血薄僵尸，大尸潮 180 秒 5 批快攻+重型+土匪\n3. 每关多种 Boss，后期数量更多；1 章最易、5 章可过\n4. 全单位等级固定 ^1，移除升级入口；节日单位剔除\n5. 土匪全局出现（主线仅近战）\n6. 无尽之桥 1000 段 / 4000 波，免费进入、奖励翻倍\n7. 燃料上限 60、1 分钟回 1 点，打关卡不耗油\n8. 初始勇气 20；编队界面 7 格（战斗仍上 6 个）",
+  "url": "https://gh-proxy.com/https://github.com/CheapJBH/dead-ahead-reforged/releases/download/5.6.6/DeadAhead-Reforged-5.6.6.apk"
 }
